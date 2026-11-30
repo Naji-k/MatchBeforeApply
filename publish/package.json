@@ -16,7 +16,7 @@
     "@sveltejs/kit": "3.4.0",
     "@tailwindcss/vite": "^4.3.4",
     "@types/eslint": "^9.6.0",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "eslint": "^10.13.0",
     "eslint-plugin-svelte": "^3.24.1",
     "globals": "^17.12.0",
